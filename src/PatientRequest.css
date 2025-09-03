@@ -1,0 +1,28 @@
+.patient-request-container {
+    padding: 20px;
+    max-width: 500px;
+    margin: auto;
+  }
+  
+  .patient-request-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .patient-request-form input,
+  .patient-request-form select {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+  }
+  
+  .patient-request-form button {
+    padding: 10px;
+    background-color: #2196f3;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  

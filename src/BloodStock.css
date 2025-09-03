@@ -1,0 +1,24 @@
+.blood-stock-container {
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+  }
+  
+  .blood-stock-table {
+    width: 100%;
+    border-collapse: collapse;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .blood-stock-table th,
+  .blood-stock-table td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    text-align: center;
+  }
+  
+  .blood-stock-table th {
+    background-color: #2196f3;
+    color: white;
+  }
+  

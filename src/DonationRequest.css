@@ -1,0 +1,28 @@
+.donation-request-container {
+    padding: 20px;
+    max-width: 500px;
+    margin: auto;
+  }
+  
+  .donation-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .donation-form input,
+  .donation-form select {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+  }
+  
+  .donation-form button {
+    padding: 10px;
+    background-color: #2196f3;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
